@@ -83,7 +83,6 @@ const SPACING = [
   { utility: "p-menu-sm", className: "w-menu-sm" },
   { utility: "p-menu-md", className: "w-menu-md" },
   { utility: "p-container", className: "w-container" },
-  { utility: "p-content", className: "w-content" },
 ];
 
 function Code({ children }: { children: ReactNode }) {

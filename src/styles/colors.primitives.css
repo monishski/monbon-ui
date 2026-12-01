@@ -135,6 +135,13 @@
   --red-11: #ce2c31;
   --red-12: #641723;
   --red-contrast: #fff;
+
+  --chart-blue: #36a2eb;
+  --chart-pink: #ff6384;
+  --chart-teal: #4bc0c0;
+  --chart-orange: #ff9f40;
+  --chart-purple: #9966ff;
+  --chart-yellow: #ffcd56;
 }
 
 .dark,
@@ -246,4 +253,11 @@
   --red-11: #ff9592;
   --red-12: #ffd1d9;
   --red-contrast: #fff;
+
+  --chart-blue: #178ed5;
+  --chart-pink: #e3496d;
+  --chart-teal: #169c9d;
+  --chart-orange: #d37906;
+  --chart-purple: #8d59f1;
+  --chart-yellow: #b88c06;
 }
