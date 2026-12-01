@@ -1,0 +1,26 @@
+stories/primitives/badge.stories.tsx
+  s_9108ba045b5c3e::t_a5b9fc43a497a1 47,61,84
+stories/primitives/spinner.stories.tsx
+  s_9108ba045b5c3e::t_ccfebed645be1b 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1edd13934729d28f5ac896e13c2ee2cfa4ef7062",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_9108ba045b5c3e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f03f1784-bd65-4a6d-9403-9593808099d7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
