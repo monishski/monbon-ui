@@ -1,2 +1,16 @@
-export { Skeleton, type SkeletonProps } from "./skeleton";
-export { skeletonVariants, type SkeletonVariantProps } from "./skeleton.variants";
+export {
+  Skeleton,
+  TextSkeleton,
+  AvatarSkeleton,
+  type SkeletonProps,
+  type TextSkeletonProps,
+  type AvatarSkeletonProps,
+} from "./skeleton";
+export {
+  skeletonVariants,
+  textSkeletonVariants,
+  avatarSkeletonVariants,
+  type SkeletonVariantProps,
+  type TextSkeletonVariantProps,
+  type AvatarSkeletonVariantProps,
+} from "./skeleton.variants";

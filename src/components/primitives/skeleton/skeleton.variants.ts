@@ -1,6 +1,8 @@
 import type { VariantProps } from "tailwind-variants";
 
 import { tv } from "../../../utils/tv";
+import { avatarVariants } from "../avatar/avatar.variants";
+import { typographyVariants } from "../typography/typography.variants";
 
 export const skeletonVariants = tv({
   base: ["rounded-element-sm animate-pulse"],
@@ -16,3 +18,28 @@ export const skeletonVariants = tv({
 });
 
 export type SkeletonVariantProps = VariantProps<typeof skeletonVariants>;
+
+// NOTE: as tall as its font size, with the rest of the line height as margin
+export const textSkeletonVariants = tv({
+  base: "my-[calc((1lh_-_1em)/2)] h-[1em]",
+  variants: {
+    type: typographyVariants.variants.type,
+  },
+  defaultVariants: {
+    type: "body-md",
+  },
+});
+
+export type TextSkeletonVariantProps = VariantProps<typeof textSkeletonVariants>;
+
+export const avatarSkeletonVariants = tv({
+  base: "shrink-0 rounded-full",
+  variants: {
+    size: avatarVariants.variants.size,
+  },
+  defaultVariants: {
+    size: "md",
+  },
+});
+
+export type AvatarSkeletonVariantProps = VariantProps<typeof avatarSkeletonVariants>;
