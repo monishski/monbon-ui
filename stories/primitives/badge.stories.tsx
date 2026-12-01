@@ -44,7 +44,7 @@ export const Default: Story = {
 
 export const Variants: Story = {
   render: () => (
-    <Row className="flex-wrap gap-2 p-4">
+    <Row wrap="wrap" gap="sm" className="p-4">
       <Badge variant="primary">Primary</Badge>
       <Badge variant="secondary">Secondary</Badge>
       <Badge variant="outline">Outline</Badge>
@@ -58,7 +58,7 @@ export const Variants: Story = {
 
 export const WithIcons: Story = {
   render: () => (
-    <Row className="flex-wrap gap-2 p-4">
+    <Row wrap="wrap" gap="sm" className="p-4">
       <Badge variant="success">
         <Check />
         Success
@@ -81,7 +81,7 @@ export const WithIcons: Story = {
 
 export const AsLink: Story = {
   render: () => (
-    <Row className="flex-wrap gap-2 p-4">
+    <Row wrap="wrap" gap="sm" className="p-4">
       <Badge variant="primary" render={<a href="#" />}>
         Link <ExternalLink />
       </Badge>
