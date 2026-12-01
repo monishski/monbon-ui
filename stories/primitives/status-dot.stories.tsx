@@ -9,7 +9,7 @@ const variantArgTypes = getVariantArgTypes<StatusDotVariantProps>({
   variants: statusDotVariants.variants,
   defaultVariants: statusDotVariants.defaultVariants,
   descriptions: {
-    status: "Status color",
+    color: "Dot color: a status, or a chart series",
     size: "Dot size",
   },
 });
@@ -36,21 +36,34 @@ export const Default: Story = {
   },
 };
 
-export const Statuses: Story = {
+export const Colors: Story = {
   render: () => (
-    <Row className="items-center gap-4 p-4">
-      <StatusDot status="positive" />
-      <StatusDot status="neutral" />
-      <StatusDot status="negative" />
-      <StatusDot status="accent" />
-      <StatusDot status="default" />
+    <Row gap="lg" className="p-4">
+      <StatusDot color="positive" />
+      <StatusDot color="neutral" />
+      <StatusDot color="negative" />
+      <StatusDot color="accent" />
+      <StatusDot color="default" />
+    </Row>
+  ),
+};
+
+export const ChartColors: Story = {
+  render: () => (
+    <Row gap="lg" className="p-4">
+      <StatusDot color="chart-1" />
+      <StatusDot color="chart-2" />
+      <StatusDot color="chart-3" />
+      <StatusDot color="chart-4" />
+      <StatusDot color="chart-5" />
+      <StatusDot color="chart-6" />
     </Row>
   ),
 };
 
 export const Sizes: Story = {
   render: () => (
-    <Row className="items-end gap-4 p-4">
+    <Row align="end" gap="lg" className="p-4">
       <StatusDot size="xs" />
       <StatusDot size="sm" />
       <StatusDot size="md" />

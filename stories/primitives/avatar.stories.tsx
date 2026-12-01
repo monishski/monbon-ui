@@ -82,7 +82,7 @@ export const Image: Story = {
 
 export const Sizes: Story = {
   render: () => (
-    <Row className="items-end gap-4 p-4">
+    <Row align="end" gap="lg" className="p-4">
       <Avatar size="2xs" alt="Alex Morgan" fallback="AM" />
       <Avatar size="xs" alt="Alex Morgan" fallback="AM" />
       <Avatar size="sm" alt="Alex Morgan" fallback="AM" />
@@ -94,7 +94,7 @@ export const Sizes: Story = {
 
 export const FallbackIcon: Story = {
   render: () => (
-    <Row className="items-end gap-4 p-4">
+    <Row align="end" gap="lg" className="p-4">
       <Avatar size="2xs" alt="Store" fallback={<Store />} />
       <Avatar size="xs" alt="Store" fallback={<Store />} />
       <Avatar size="sm" alt="Store" fallback={<Store />} />
@@ -106,12 +106,12 @@ export const FallbackIcon: Story = {
 
 export const Badge: Story = {
   render: () => (
-    <Row className="items-end gap-4 p-4">
+    <Row align="end" gap="lg" className="p-4">
       <Avatar
         size="sm"
         alt="Alex Morgan"
         fallback="AM"
-        badge={<StatusDot status="positive" size="sm" />}
+        badge={<StatusDot color="positive" size="sm" />}
       />
       <Avatar size="md" alt="Alex Morgan" fallback="AM" badge={<Check />} />
       <Avatar
@@ -119,7 +119,7 @@ export const Badge: Story = {
         alt="Ana Thomas"
         src={portrait}
         fallback="AT"
-        badge={<StatusDot status="accent" size="lg" />}
+        badge={<StatusDot color="accent" size="lg" />}
       />
     </Row>
   ),
