@@ -1,0 +1,32 @@
+stories/primitives/skeleton.stories.tsx
+  h_8087c96937daf8 9
+  s_460ea9545281fc::t_740e379547a437 4-8,25-30,32-40,42,46-48,50-61,63,67,69-71,75
+  s_460ea9545281fc::t_d54c7b988fe4df 10,72-74
+src/components/primitives/skeleton/skeleton.variants.ts
+  h_8087c96937daf8 4-5,21-45
+src/components/primitives/skeleton/index.ts
+  s_460ea9545281fc::t_57fc18693786a1 1-16
+src/components/primitives/skeleton/skeleton.tsx
+  s_460ea9545281fc::t_42de2906d7a340 4-11,29-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "73494a59d56ad18191a99bae1df0a764747f9966",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_460ea9545281fc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8b6e7e33-7e27-484c-8cee-fb7ea39f7dab",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
