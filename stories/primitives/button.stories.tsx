@@ -21,6 +21,7 @@ const variantArgTypes = getVariantArgTypes<ButtonVariantsProps>({
     size: "Button size",
     disabled: "Disable state",
     active: "Active state",
+    muted: "Unselected beside a selected one",
     fullWidth: "Expand to full width",
   },
 });
@@ -110,6 +111,22 @@ export const Active: Story = {
       </Button>
       <Button active variant="destructive">
         Destructive
+      </Button>
+    </Row>
+  ),
+};
+
+export const Muted: Story = {
+  render: () => (
+    <Row gap="xs" className="p-4">
+      <Button variant="ghost" size="xs" active>
+        Groceries
+      </Button>
+      <Button variant="ghost" size="xs" muted>
+        Bills
+      </Button>
+      <Button variant="ghost" size="xs" muted>
+        Eating out
       </Button>
     </Row>
   ),

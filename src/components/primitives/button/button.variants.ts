@@ -7,7 +7,7 @@ export const buttonVariants = tv({
   extend: baseButtonVariants,
   variants: {
     size: {
-      xs: "typography-body-xs h-element-xs rounded-element-xs px-2 [&_svg]:size-3.5",
+      xs: "typography-body-xs h-element-xs rounded-element-xs gap-1.5 px-2 [&_svg]:size-3.5",
       sm: "typography-body-sm h-element-sm rounded-element-sm px-2 [&_svg]:size-4",
       md: "typography-body-md h-element-md rounded-element-md px-3 [&_svg]:size-4.5",
       lg: "typography-body-lg h-element-lg rounded-element-lg px-4 [&_svg]:size-5",

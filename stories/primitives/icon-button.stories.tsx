@@ -17,6 +17,7 @@ const variantArgTypes = getVariantArgTypes<IconButtonVariantsProps>({
     size: "Icon button size",
     disabled: "Disable icon button",
     active: "Active icon button",
+    muted: "Unselected beside a selected one",
   },
 });
 
@@ -97,6 +98,9 @@ export const Disabled: Story = {
 export const Sizes: Story = {
   render: () => (
     <Row className="p-4">
+      <IconButton size="3xs">
+        <Heart />
+      </IconButton>
       <IconButton size="2xs">
         <Heart />
       </IconButton>

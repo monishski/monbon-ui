@@ -33,6 +33,9 @@ export const baseButtonVariants = tv({
     active: {
       true: "",
     },
+    muted: {
+      true: "opacity-50 hover:opacity-100 focus-visible:opacity-100",
+    },
   },
   compoundVariants: [
     { active: true, variant: "primary", class: "bg-accent-solid-hover" },
@@ -48,5 +51,6 @@ export const baseButtonVariants = tv({
   defaultVariants: {
     variant: "primary",
     disabled: false,
+    muted: false,
   },
 });
