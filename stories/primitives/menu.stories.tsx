@@ -49,7 +49,7 @@ import {
   MenuTrigger,
 } from "../../src/components/primitives/menu";
 import { Thumbnail } from "../../src/components/primitives/thumbnail";
-import { Text } from "../../src/components/primitives/typography";
+import { Typography } from "../../src/components/primitives/typography";
 
 function CheckboxMenu() {
   const [showBalance, setShowBalance] = useState(true);
@@ -293,10 +293,10 @@ export const Description: Story = {
             <Paperclip />
           </Thumbnail>
           <Stack align="start" className="min-w-0" gap="none" grow>
-            <Text>Add files or photos</Text>
-            <Text color="muted" type="supporting">
+            <Typography>Add files or photos</Typography>
+            <Typography color="muted" type="supporting">
               Upload a document or image
-            </Text>
+            </Typography>
           </Stack>
           <MenuShortcut>⌘U</MenuShortcut>
         </MenuItem>
@@ -305,10 +305,10 @@ export const Description: Story = {
             <Camera />
           </Thumbnail>
           <Stack align="start" className="min-w-0" gap="none" grow>
-            <Text>Take a screenshot</Text>
-            <Text color="muted" type="supporting">
+            <Typography>Take a screenshot</Typography>
+            <Typography color="muted" type="supporting">
               Capture part of your screen
-            </Text>
+            </Typography>
           </Stack>
         </MenuItem>
         <MenuSeparator />
@@ -323,10 +323,10 @@ export const Description: Story = {
                 <HardDrive />
               </Thumbnail>
               <Stack align="start" className="min-w-0" gap="none" grow>
-                <Text>Google Drive</Text>
-                <Text color="muted" type="supporting">
+                <Typography>Google Drive</Typography>
+                <Typography color="muted" type="supporting">
                   Search and read files
-                </Text>
+                </Typography>
               </Stack>
             </MenuItem>
             <MenuItem>
@@ -334,10 +334,10 @@ export const Description: Story = {
                 <Mail />
               </Thumbnail>
               <Stack align="start" className="min-w-0" gap="none" grow>
-                <Text>Gmail</Text>
-                <Text color="muted" type="supporting">
+                <Typography>Gmail</Typography>
+                <Typography color="muted" type="supporting">
                   Read and draft email
-                </Text>
+                </Typography>
               </Stack>
             </MenuItem>
             <MenuSeparator />
@@ -352,10 +352,10 @@ export const Description: Story = {
                     <MessagesSquare />
                   </Thumbnail>
                   <Stack align="start" className="min-w-0" gap="none" grow>
-                    <Text>Slack</Text>
-                    <Text color="muted" type="supporting">
+                    <Typography>Slack</Typography>
+                    <Typography color="muted" type="supporting">
                       Read channels and threads
-                    </Text>
+                    </Typography>
                   </Stack>
                 </MenuItem>
                 <MenuItem>
@@ -363,10 +363,10 @@ export const Description: Story = {
                     <BookOpen />
                   </Thumbnail>
                   <Stack align="start" className="min-w-0" gap="none" grow>
-                    <Text>Notion</Text>
-                    <Text color="muted" type="supporting">
+                    <Typography>Notion</Typography>
+                    <Typography color="muted" type="supporting">
                       Search pages and databases
-                    </Text>
+                    </Typography>
                   </Stack>
                 </MenuItem>
               </MenuSubContent>

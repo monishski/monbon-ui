@@ -4,7 +4,7 @@ import { useRender } from "@base-ui/react/use-render";
 
 import { getVariantProps } from "../../../utils/tailwind-variants";
 import { Flex, Stack } from "../flex";
-import { Text } from "../typography";
+import { Typography } from "../typography";
 import {
   listItemVariants,
   listVariants,
@@ -60,11 +60,11 @@ export function ListItem({
             )}
             {/* Grows from nothing, so a long label truncates before the end moves */}
             <Stack as="span" grow align="start" gap="none" className="min-w-0">
-              <Text truncate>{label}</Text>
+              <Typography truncate>{label}</Typography>
               {description != null && (
-                <Text type="supporting" color="muted" truncate>
+                <Typography type="supporting" color="muted" truncate>
                   {description}
-                </Text>
+                </Typography>
               )}
             </Stack>
             {end != null && (

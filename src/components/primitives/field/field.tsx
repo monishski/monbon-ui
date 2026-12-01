@@ -2,7 +2,7 @@ import type { ComponentProps, ReactNode } from "react";
 
 import { Stack } from "../flex";
 import { Label } from "../label";
-import { Text } from "../typography";
+import { Typography } from "../typography";
 import { fieldVariants } from "./field.variants";
 
 export type FieldProps = ComponentProps<"div"> & {
@@ -37,14 +37,14 @@ export function Field({
 }
 
 const RequiredAsterisk = () => (
-  <Text
+  <Typography
     type="label"
     color="error"
     fullWidth={false}
     className="w-min leading-0 select-none"
   >
     *
-  </Text>
+  </Typography>
 );
 
 export type FieldLabelProps = ComponentProps<"label"> & {
@@ -64,7 +64,7 @@ export type FieldDescriptionProps = Omit<ComponentProps<"p">, "color">;
 
 export function FieldDescription({ className, ...props }: FieldDescriptionProps) {
   return (
-    <Text
+    <Typography
       {...props}
       as="p"
       type="supporting"
@@ -82,7 +82,7 @@ export function FieldError({ className, children, ...props }: FieldErrorProps) {
   if (!children) return null;
 
   return (
-    <Text
+    <Typography
       {...props}
       as="p"
       type="supporting"
@@ -92,6 +92,6 @@ export function FieldError({ className, children, ...props }: FieldErrorProps) {
       className={error({ className })}
     >
       {children}
-    </Text>
+    </Typography>
   );
 }

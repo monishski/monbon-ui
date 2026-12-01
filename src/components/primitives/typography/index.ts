@@ -1,4 +1,2 @@
-export * from "./heading";
-export * from "./heading.variants";
-export * from "./text";
-export * from "./text.variants";
+export * from "./typography";
+export * from "./typography.variants";
