@@ -10,11 +10,12 @@ export const comboboxVariants = tv({
       "bg-panel border-default-line text-default-text-contrast border bg-clip-padding shadow-xs",
       "select-none",
       "transition-all duration-150 ease-in-out",
-      "typography-body-md h-element-md rounded-element-md pr-1.5 pl-3 [&>svg]:size-4.5",
+      "typography-body-md rounded-element-md pr-1.5 pl-3 [&>svg]:size-4.5",
       "[&>svg]:pointer-events-none [&>svg]:shrink-0 [&>svg]:stroke-[1.5]",
       // Highlighted while open, read from Base UI's trigger
       "has-data-[popup-open]:border-accent-border has-data-[popup-open]:ring-accent-bg has-data-[popup-open]:ring-focus",
     ],
+    chips: "min-w-0 flex-1",
     badge: "min-w-5 px-1.5 py-0",
     trigger: "data-[popup-open]:bg-default-bg-hover",
     triggerIcon: "transition-transform duration-200 in-data-[popup-open]:rotate-180",
@@ -67,13 +68,21 @@ export const comboboxVariants = tv({
     clear: "data-popup-open:not-hover:bg-transparent",
   },
   variants: {
+    variant: {
+      count: {
+        root: "h-element-md",
+      },
+      chips: {
+        root: "min-h-element-md w-72 justify-start",
+        trigger: "ml-auto",
+      },
+    },
     // The badge is always rendered so the field keeps its width
     hasValue: {
       false: {
         badge: "invisible",
       },
     },
-    // Highlighted while something is selected
     active: {
       true: {
         root: "border-accent-border ring-accent-bg ring-focus",
@@ -90,6 +99,19 @@ export const comboboxVariants = tv({
         itemLabel: "opacity-50 in-data-[highlighted]:opacity-100",
       },
     },
+  },
+  compoundVariants: [
+    // The chips sit as far from the start as from the top
+    {
+      variant: "chips",
+      hasValue: true,
+      class: {
+        root: "py-0.75 pl-0.75",
+      },
+    },
+  ],
+  defaultVariants: {
+    variant: "count",
   },
 });
 

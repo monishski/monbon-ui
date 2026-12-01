@@ -1,7 +1,9 @@
 /* Layout semantics — radius by role, plus the padding those radii nest inside.
-   Inner radius = outer radius minus that surface's padding. */
+   A menu's inner radius is its radius minus its padding. */
 
 @theme {
+  --radius-element-3xs: var(--radius-sm); /* 4px */
+  --radius-element-2xs: var(--radius-md); /* 6px */
   --radius-element-xs: var(--radius-md); /* 6px */
   --radius-element-sm: var(--radius-lg); /* 8px */
   --radius-element-md: 0.625rem; /* 10px */
@@ -15,19 +17,16 @@
   --radius-menu-md: var(--radius-xl); /* 12px */
   --radius-menu-inner: calc(var(--radius-menu-md) - var(--spacing-menu-md)); /* 8px */
 
-  --spacing-container: 0.5rem; /* 8px */
+  --spacing-container: 1rem; /* 16px */
   --radius-container: 1rem; /* 16px */
-  --radius-container-inner: calc(
-    var(--radius-container) - var(--spacing-container)
-  ); /* 12px */
-
-  --spacing-content: 1rem; /* 16px */
+  --radius-container-inner: var(--radius-lg); /* 8px */
 
   --ring-width-focus: var(--size-ring); /* 2px */
 }
 
 /* Element sizes as Tailwind spacing (h-element-md, size-element-sm, …) */
 @theme inline {
+  --spacing-element-3xs: var(--size-element-3xs);
   --spacing-element-2xs: var(--size-element-2xs);
   --spacing-element-xs: var(--size-element-xs);
   --spacing-element-sm: var(--size-element-sm);

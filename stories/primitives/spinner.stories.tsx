@@ -41,7 +41,7 @@ export const Default: Story = {
 
 export const Sizes: Story = {
   render: () => (
-    <Row className="gap-4 p-4">
+    <Row gap="lg" className="p-4">
       <Spinner size="xs" />
       <Spinner size="sm" />
       <Spinner size="md" />

@@ -8,7 +8,7 @@ import {
   type DateInputProps,
 } from "../../src/components/primitives/date-input";
 import { Row, Stack } from "../../src/components/primitives/flex";
-import { Text } from "../../src/components/primitives/typography";
+import { Typography } from "../../src/components/primitives/typography";
 
 function ControlledDateInput(props: DateInputProps) {
   const [value, setValue] = useState<CalendarDate | null>(props.value ?? null);
@@ -72,9 +72,9 @@ export const LeftIcon: Story = {
 export const MinAndMax: Story = {
   render: (args) => (
     <Stack gap="xs" align="start" className="w-72">
-      <Text type="supporting" color="muted">
+      <Typography type="supporting" color="muted">
         Min {args.minValue?.toString()} · Max {args.maxValue?.toString()}
-      </Text>
+      </Typography>
       <ControlledDateInput {...args} />
     </Stack>
   ),

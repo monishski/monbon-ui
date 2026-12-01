@@ -1,4 +1,5 @@
 :root {
+  --size-element-3xs: 1rem; /* 16px */
   --size-element-2xs: 1.25rem; /* 20px */
   --size-element-xs: 1.5rem; /* 24px */
   --size-element-sm: 1.75rem; /* 28px */

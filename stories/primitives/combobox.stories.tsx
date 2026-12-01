@@ -23,7 +23,7 @@ import {
   TooltipContent,
   TooltipTrigger,
 } from "../../src/components/primitives/tooltip";
-import { Text } from "../../src/components/primitives/typography";
+import { Typography } from "../../src/components/primitives/typography";
 import { useDebouncedValue } from "../../src/hooks/use-debounced-value";
 
 type Option = { id: string; name: string };
@@ -182,7 +182,7 @@ function PagedCombobox() {
       onInputValueChange={setSearch}
       itemToStringLabel={(option) => option.name}
       itemToStringValue={(option) => option.id}
-      placeholder="Search 1,000 options"
+      searchPlaceholder="Search 1,000 options"
       emptyMessage="No options found"
       isSearching={isSearching}
       hasMore={!isSearching && hasNextPage}
@@ -208,7 +208,7 @@ const meta = {
     options: categories,
     itemToStringLabel: (option: Option) => option.name,
     itemToStringValue: (option: Option) => option.id,
-    placeholder: "Search categories",
+    searchPlaceholder: "Search categories",
     emptyMessage: "No categories found",
   },
 } satisfies Meta<typeof LocalCombobox>;
@@ -225,9 +225,33 @@ export const Value: Story = {
   },
 };
 
+export const Active: Story = {
+  args: {
+    defaultValue: [categories[2], categories[9]],
+    active: true,
+  },
+};
+
 export const Icon: Story = {
   args: {
     icon: <Tags />,
+  },
+};
+
+export const Chips: Story = {
+  args: {
+    variant: "chips",
+    placeholder: "Select categories",
+    defaultValue: [categories[2], categories[9], categories[14]],
+  },
+};
+
+export const MaxChips: Story = {
+  args: {
+    variant: "chips",
+    placeholder: "Select categories",
+    maxChips: 2,
+    defaultValue: [categories[2], categories[9], categories[0], categories[13]],
   },
 };
 
@@ -242,10 +266,10 @@ export const SettingsMenu: Story = {
         isOptionHidden={({ id }) => hideZeroSpend && !spendById[id]}
         renderItem={({ id, name }) => (
           <Row justify="start" wrap="nowrap" gap="2xs">
-            <Text fullWidth={false} truncate className="min-w-0">
+            <Typography fullWidth={false} truncate className="min-w-0">
               {name}
-            </Text>
-            <Text
+            </Typography>
+            <Typography
               type="supporting"
               color="placeholder"
               fullWidth={false}
@@ -253,15 +277,15 @@ export const SettingsMenu: Story = {
               className="shrink-0"
             >
               ·
-            </Text>
-            <Text
+            </Typography>
+            <Typography
               type="supporting"
               color="muted"
               fullWidth={false}
               className="shrink-0 tabular-nums"
             >
               {formatPence({ pence: spendById[id] ?? 0 })}
-            </Text>
+            </Typography>
           </Row>
         )}
         isHeldOpen={settingsOpen}
@@ -285,9 +309,9 @@ export const SettingsMenu: Story = {
                     onCheckedChange={setHideZeroSpend}
                   />
                 </Row>
-                <Text color="muted" type="supporting" wrap="nowrap" truncate>
+                <Typography color="muted" type="supporting" wrap="nowrap" truncate>
                   Hide options with no spend
-                </Text>
+                </Typography>
               </Stack>
             </PopoverContent>
           </Popover>
@@ -340,7 +364,7 @@ export const Virtualized: Story = {
   args: {
     label: "Options",
     options: manyOptions,
-    placeholder: "Search 1,000 options",
+    searchPlaceholder: "Search 1,000 options",
     emptyMessage: "No options found",
   },
 };

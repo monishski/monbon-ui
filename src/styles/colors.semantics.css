@@ -161,6 +161,13 @@
   --neutral-text-placeholder: var(--gray-9);
   --neutral-text-disabled: var(--gray-8);
   --neutral-contrast: var(--gray-contrast);
+
+  --chart-1: var(--chart-blue);
+  --chart-2: var(--chart-pink);
+  --chart-3: var(--chart-teal);
+  --chart-4: var(--chart-orange);
+  --chart-5: var(--chart-purple);
+  --chart-6: var(--chart-yellow);
 }
 
 /* Semantic colours as the only Tailwind colours (bg-accent-solid, text-default-text, …) */
@@ -315,4 +322,11 @@
   --color-neutral-text-placeholder: var(--neutral-text-placeholder);
   --color-neutral-text-disabled: var(--neutral-text-disabled);
   --color-neutral-contrast: var(--neutral-contrast);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-chart-6: var(--chart-6);
 }

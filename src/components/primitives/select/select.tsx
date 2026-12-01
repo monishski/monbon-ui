@@ -8,7 +8,18 @@ import { ChevronDown, ChevronUp, X } from "lucide-react";
 import { getVariantProps } from "../../../utils/tailwind-variants";
 import { IconButton } from "../button";
 import { Row } from "../flex";
-import { selectVariants, type SelectVariantsProps } from "./select.variants";
+import {
+  selectVariants,
+  type SelectSize,
+  type SelectVariantsProps,
+} from "./select.variants";
+
+// The in-field buttons are a size below the trigger, and the popup sits closer to
+// a smaller one
+const SELECT_SIZES = {
+  sm: { iconButtonSize: "2xs", sideOffset: 2 },
+  md: { iconButtonSize: "xs", sideOffset: 4 },
+} as const satisfies Record<SelectSize, unknown>;
 
 export type SelectProps<
   Value,
@@ -41,6 +52,7 @@ export function Select<Value, Multiple extends boolean | undefined = false>({
   ...props
 }: SelectProps<Value, Multiple>) {
   const [open, setOpen] = useState(false);
+  const { iconButtonSize, sideOffset } = SELECT_SIZES[size];
 
   const { variantProps, componentProps } = getVariantProps(
     {
@@ -102,7 +114,7 @@ export function Select<Value, Multiple extends boolean | undefined = false>({
           {onClear && value != null && (!Array.isArray(value) || value.length > 0) && (
             <IconButton
               variant="ghost"
-              size={size === "sm" ? "2xs" : "xs"}
+              size={iconButtonSize}
               className={selectTriggerIconButton()}
               onClick={handleClear}
               onPointerDown={handleClear}
@@ -119,7 +131,7 @@ export function Select<Value, Multiple extends boolean | undefined = false>({
             nativeButton={false}
             tabIndex={-1}
             variant="ghost"
-            size={size === "sm" ? "2xs" : "xs"}
+            size={iconButtonSize}
             className={selectTriggerIconButton()}
             active={open || props.open}
           />
@@ -128,7 +140,7 @@ export function Select<Value, Multiple extends boolean | undefined = false>({
 
       <BaseSelect.Portal>
         <BaseSelect.Positioner
-          sideOffset={alignItemWithTrigger ? 0 : size === "sm" ? 2 : 4}
+          sideOffset={alignItemWithTrigger ? 0 : sideOffset}
           alignItemWithTrigger={alignItemWithTrigger}
         >
           <BaseSelect.Popup

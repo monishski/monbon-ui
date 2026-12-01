@@ -1,7 +1,13 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 
 import { Row, Stack } from "../../src/components/primitives/flex";
-import { Skeleton } from "../../src/components/primitives/skeleton";
+import {
+  AvatarSkeleton,
+  Skeleton,
+  TextSkeleton,
+} from "../../src/components/primitives/skeleton";
+import { Surface } from "../../src/components/primitives/surface";
+import { Typography } from "../../src/components/primitives/typography";
 
 const meta = {
   title: "Components/Feedback/Skeleton",
@@ -16,39 +22,56 @@ export default meta;
 
 type Story = StoryObj<typeof meta>;
 
-export const Avatar: Story = {
+// NOTE: A plain block, for shapes no semantic skeleton covers
+export const Default: Story = {
+  render: () => <Skeleton className="rounded-container h-32 w-62" />,
+};
+
+export const Subtle: Story = {
   render: () => (
-    <Row gap="lg">
-      <Skeleton className="size-12 rounded-full" />
-      <Stack align="start" gap="sm">
-        <Skeleton className="h-4 w-62" />
-        <Skeleton className="h-4 w-50" />
+    <Surface
+      variant="inset"
+      radius="container-inner"
+      padding="none"
+      className="px-3 py-2"
+    >
+      <Stack align="start" gap="2xs">
+        <TextSkeleton variant="subtle" type="display-3" className="w-40" />
+        <TextSkeleton variant="subtle" type="supporting" className="w-48" />
+      </Stack>
+    </Surface>
+  ),
+};
+
+// Each line takes its type's line height, but only its font size is drawn
+export const Text_: Story = {
+  name: "Text",
+  render: () => (
+    <Row gap="xl" align="start">
+      <Stack align="start" gap="2xs">
+        <TextSkeleton type="display-3" className="w-40" />
+        <TextSkeleton type="supporting" className="w-48" />
+        <TextSkeleton type="supporting" className="w-24" />
+      </Stack>
+      <Stack align="start" gap="2xs">
+        <Typography as="h3" type="display-3" family="number">
+          −£74,581.24
+        </Typography>
+        <Typography type="supporting">£77,632.63 out · £3,051.39 in</Typography>
+        <Typography type="supporting">2622 transactions</Typography>
       </Stack>
     </Row>
   ),
 };
 
-export const Card: Story = {
+export const Avatar: Story = {
   render: () => (
-    <Stack align="start" gap="md">
-      <Skeleton className="rounded-container h-32 w-62" />
-      <Stack align="start" gap="sm">
-        <Skeleton className="h-4 w-62" />
-        <Skeleton className="h-4 w-50" />
+    <Row gap="sm">
+      <AvatarSkeleton size="md" />
+      <Stack align="start" gap="none">
+        <TextSkeleton type="body-md" className="w-32" />
+        <TextSkeleton type="supporting" className="w-20" />
       </Stack>
-    </Stack>
-  ),
-};
-
-export const Subtle: Story = {
-  render: () => (
-    <Stack
-      align="start"
-      gap="sm"
-      className="bg-default-bg rounded-container-inner p-content"
-    >
-      <Skeleton variant="subtle" className="h-9 w-40" />
-      <Skeleton variant="subtle" className="h-4 w-50" />
-    </Stack>
+    </Row>
   ),
 };

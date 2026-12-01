@@ -8,7 +8,7 @@ import {
   type DateRangeInputProps,
 } from "../../src/components/primitives/date-range-input";
 import { Row, Stack } from "../../src/components/primitives/flex";
-import { Text } from "../../src/components/primitives/typography";
+import { Typography } from "../../src/components/primitives/typography";
 
 function ControlledDateRangeInput(props: DateRangeInputProps) {
   const [value, setValue] = useState<DateRangeInputProps["value"]>(props.value ?? null);
@@ -109,9 +109,9 @@ export const LeftIcon: Story = {
 export const MinAndMax: Story = {
   render: (args) => (
     <Stack gap="xs" align="start" className="w-80">
-      <Text type="supporting" color="muted">
+      <Typography type="supporting" color="muted">
         Min {args.minValue?.toString()} · Max {args.maxValue?.toString()}
-      </Text>
+      </Typography>
       <ControlledDateRangeInput {...args} />
     </Stack>
   ),
