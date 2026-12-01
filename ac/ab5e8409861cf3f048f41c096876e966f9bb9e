@@ -1,0 +1,36 @@
+src/components/primitives/status-dot/status-dot.variants.ts
+  s_460ea9545281fc::t_971405edfe4ba5 8,14-19,22,30
+stories/primitives/avatar.stories.tsx
+  s_9108ba045b5c3e::t_5d6525282593d8 85,97,109,114,122
+stories/primitives/status-dot.stories.tsx
+  s_9108ba045b5c3e::t_d90b47ebd3697a 12,39,41-59,66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "acab5e8409861cf3f048f41c096876e966f9bb9e",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_460ea9545281fc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8b6e7e33-7e27-484c-8cee-fb7ea39f7dab",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    },
+    "s_9108ba045b5c3e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f03f1784-bd65-4a6d-9403-9593808099d7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
