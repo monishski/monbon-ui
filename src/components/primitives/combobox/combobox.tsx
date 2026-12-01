@@ -8,11 +8,12 @@ import { Check, ChevronDown, Search, X } from "lucide-react";
 
 import { Badge } from "../badge";
 import { Button, IconButton } from "../button";
+import { Chip } from "../chip";
 import { Flex, Row, Stack } from "../flex";
 import { ScrollArea } from "../scroll-area";
-import { Skeleton } from "../skeleton";
+import { TextSkeleton } from "../skeleton";
 import { Spinner } from "../spinner";
-import { Text } from "../typography";
+import { Typography } from "../typography";
 import { comboboxVariants } from "./combobox.variants";
 
 // Placeholder rows shown while more rows load
@@ -38,13 +39,22 @@ export type ComboboxProps<Item> = {
   itemToStringValue: (item: Item) => string;
   label: string;
   icon?: ReactNode;
+  // Shows the selection as a count beside the label, or like a Select: the
+  // placeholder, then a chip for each item with an X to remove it
+  variant?: "count" | "chips";
+  // With chips, the most to show before the rest are summed up as "+3"
+  maxChips?: number;
+  // Rings the field, e.g. to show a filter is applied
+  active?: boolean;
   renderItem?: (item: Item) => ReactNode;
   // Fades a row that matters less, e.g. one with nothing behind it. It comes
   // back while highlighted
   isItemMuted?: (item: Item) => boolean;
   // Content of a placeholder row while more rows load, shaped like an item
   renderItemSkeleton?: (index: number) => ReactNode;
+  // In the field with chips while nothing is selected, like a Select's
   placeholder?: string;
+  searchPlaceholder?: string;
   emptyMessage?: ReactNode;
   // Rendered at the end of the search row, e.g. a settings menu
   headerEnd?: ReactNode;
@@ -75,12 +85,16 @@ export function Combobox<Item>({
   itemToStringValue,
   label,
   icon,
+  variant = "count",
+  maxChips,
+  active = false,
   renderItem,
   isItemMuted,
   renderItemSkeleton = (index) => (
-    <Skeleton className={index % 2 ? "h-3.5 w-1/2" : "h-3.5 w-2/3"} />
+    <TextSkeleton className={index % 2 ? "w-1/2" : "w-2/3"} />
   ),
-  placeholder = "Search",
+  placeholder = label,
+  searchPlaceholder = "Search",
   emptyMessage = "No results found",
   headerEnd,
   footerStart,
@@ -170,6 +184,7 @@ export function Combobox<Item>({
 
   const {
     root,
+    chips,
     badge,
     trigger,
     triggerIcon,
@@ -188,10 +203,14 @@ export function Combobox<Item>({
     footer,
     clear,
   } = comboboxVariants({
+    variant,
     hasValue: value.length > 0,
-    active: value.length > 0,
+    active,
     disabled: isLoading,
   });
+
+  const chipItems = value.slice(0, maxChips);
+  const hiddenChipCount = value.length - chipItems.length;
 
   const itemsLabel = grandTotal === 1 ? "item" : "items";
   // "16 items" for the full list, "4 of 31 items" once it's narrowed
@@ -220,11 +239,61 @@ export function Combobox<Item>({
       onItemHighlighted={handleItemHighlighted}
     >
       <Flex ref={rootRef} inline gap="1.5" className={root()}>
-        {icon}
-        {label}
-        <Badge variant="primary" aria-hidden={value.length === 0} className={badge()}>
-          {value.length}
-        </Badge>
+        {variant === "count" && (
+          <>
+            {icon}
+            {label}
+            <Badge variant="primary" aria-hidden={value.length === 0} className={badge()}>
+              <Typography
+                family="number"
+                fullWidth={false}
+                type="inherit"
+                color="inherit"
+              >
+                {value.length}
+              </Typography>
+            </Badge>
+          </>
+        )}
+        {variant === "chips" && value.length === 0 && (
+          <>
+            {icon}
+            <Typography color="placeholder" fullWidth={false} truncate>
+              {placeholder}
+            </Typography>
+          </>
+        )}
+        {variant === "chips" && value.length > 0 && (
+          <Row justify="start" wrap="wrap" gap="xs" className={chips()}>
+            {chipItems.map((selected) => (
+              <Chip
+                key={itemToStringValue(selected)}
+                variant="secondary"
+                size="xs"
+                label={itemToStringLabel(selected)}
+                onDismiss={() => {
+                  onValueChange(
+                    value.filter(
+                      (item) => itemToStringValue(item) !== itemToStringValue(selected)
+                    )
+                  );
+                }}
+              />
+            ))}
+            {hiddenChipCount > 0 && (
+              <Badge variant="primary" className={badge()}>
+                <Typography
+                  family="number"
+                  fullWidth={false}
+                  type="inherit"
+                  color="inherit"
+                >
+                  +{hiddenChipCount}
+                </Typography>
+              </Badge>
+            )}
+          </Row>
+        )}
         <BaseCombobox.Trigger
           disabled={isLoading}
           render={
@@ -252,8 +321,8 @@ export function Combobox<Item>({
               {isSearching ? <Spinner size="sm" /> : <Search />}
               <BaseCombobox.Input
                 ref={inputRef}
-                placeholder={placeholder}
-                aria-label={placeholder}
+                placeholder={searchPlaceholder}
+                aria-label={searchPlaceholder}
                 className={searchInput()}
               />
               <Row gap="2xs">
@@ -287,9 +356,9 @@ export function Combobox<Item>({
                   ))}
                 </Stack>
               ) : (
-                <Text as="p" type="body-sm" color="muted" className={empty()}>
+                <Typography as="p" type="body-sm" color="muted" className={empty()}>
                   {emptyMessage}
-                </Text>
+                </Typography>
               )}
             </BaseCombobox.Empty>
 
@@ -341,7 +410,7 @@ export function Combobox<Item>({
                           {renderItem ? (
                             renderItem(rowItem)
                           ) : (
-                            <Text truncate>{itemToStringLabel(rowItem)}</Text>
+                            <Typography truncate>{itemToStringLabel(rowItem)}</Typography>
                           )}
                         </Flex>
                         <BaseCombobox.ItemIndicator className={itemIndicator()}>
@@ -359,7 +428,7 @@ export function Combobox<Item>({
               <Row justify="between" className={footer()}>
                 <Row justify="start" gap="xs">
                   {footerStart}
-                  <Text
+                  <Typography
                     type="body-sm"
                     color="muted"
                     fullWidth={false}
@@ -367,7 +436,7 @@ export function Combobox<Item>({
                   >
                     {value.length > 0 && `${value.length} selected · `}
                     {itemCount}
-                  </Text>
+                  </Typography>
                 </Row>
 
                 {/* Kept mounted, since it only shows itself for chips */}
