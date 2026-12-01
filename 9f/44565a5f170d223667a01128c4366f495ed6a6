@@ -1,0 +1,34 @@
+src/components/primitives/button/base-button.variants.ts
+  h_8087c96937daf8 36-38,54
+stories/primitives/button.stories.tsx
+  h_8087c96937daf8 24,119-129
+  s_460ea9545281fc::t_28984a3e6bb5c3 130-134
+stories/primitives/icon-button.stories.tsx
+  h_8087c96937daf8 101-102
+  s_460ea9545281fc::t_d1bfb6caa6bfba 20,103
+src/components/primitives/button/icon-button.variants.ts
+  h_8087c96937daf8 10-12,14
+src/components/primitives/button/button.variants.ts
+  s_460ea9545281fc::t_e49a79ad6747f2 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9f44565a5f170d223667a01128c4366f495ed6a6",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_460ea9545281fc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8b6e7e33-7e27-484c-8cee-fb7ea39f7dab",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
