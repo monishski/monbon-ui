@@ -1,0 +1,58 @@
+src/components/primitives/field/field.tsx
+  s_9108ba045b5c3e::t_f9d088d976a969 5,40,47,67,85,95
+src/components/primitives/list/list.tsx
+  s_efb560940e1d21::t_0ace579d895170 7,63,65,67
+src/components/primitives/typography/index.ts
+  s_9108ba045b5c3e::t_35dec4d8237923 1-2
+src/components/primitives/typography/typography.tsx
+  s_460ea9545281fc::t_a71550146299f0 5,7-11,13-20,22,24-42,44
+src/components/primitives/typography/typography.variants.ts
+  s_460ea9545281fc::t_485fbf6c727ff0 1-2,5,7-37,49-50,92,96,100-101
+stories/primitives/date-input.stories.tsx
+  s_9108ba045b5c3e::t_8d2c06b6825dcb 11,75,77
+stories/primitives/date-range-input.stories.tsx
+  s_9108ba045b5c3e::t_0026623829f47c 11,112,114
+stories/primitives/menu.stories.tsx
+  s_9108ba045b5c3e::t_adc73957cdf211 52,296-297,299,308-309,311,326-327,329,337-338,340,355-356,358,366-367,369
+stories/primitives/scroll-area.stories.tsx
+  s_460ea9545281fc::t_1202ca70771aee 5,23,27-28,32-33,37-38,41-42,46-47,51,60,64
+stories/primitives/typography.stories.tsx
+  s_460ea9545281fc::t_e778cd49aaaace 4-8,11-13,15,29-30,38-39,42,47,56,60-61,69-123,131-134,142-143,145,153-155,163-174,183,185,187,189,194,196,198,200,205,207,209,211,216,218,220,222,233,235,237,239,244,246,248,250,261,263,265,267,272,274,276,279,284,286,288,290,296-317
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "06c7e2c1107a1d10ecd5b29b08499805e0cd0c6f",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_460ea9545281fc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8b6e7e33-7e27-484c-8cee-fb7ea39f7dab",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    },
+    "s_9108ba045b5c3e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f03f1784-bd65-4a6d-9403-9593808099d7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    },
+    "s_efb560940e1d21": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "89a003a2-44e6-4c1a-b27c-ac286b0a9150",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
