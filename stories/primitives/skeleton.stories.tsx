@@ -1,8 +1,10 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 
+import { Chip } from "../../src/components/primitives/chip";
 import { Row, Stack } from "../../src/components/primitives/flex";
 import {
   AvatarSkeleton,
+  ChipSkeleton,
   Skeleton,
   TextSkeleton,
 } from "../../src/components/primitives/skeleton";
@@ -72,6 +74,18 @@ export const Avatar: Story = {
         <TextSkeleton type="body-md" className="w-32" />
         <TextSkeleton type="supporting" className="w-20" />
       </Stack>
+    </Row>
+  ),
+};
+
+// Holds a chip's place while its value loads
+export const Chip_: Story = {
+  name: "Chip",
+  render: () => (
+    <Row gap="1.5">
+      <Chip variant="secondary" label="Groceries" onDismiss={() => {}} />
+      <ChipSkeleton className="w-24" />
+      <ChipSkeleton size="xs" className="w-20" />
     </Row>
   ),
 };

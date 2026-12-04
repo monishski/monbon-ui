@@ -3,9 +3,11 @@ import type { ComponentProps } from "react";
 import { getVariantProps } from "../../../utils/tailwind-variants";
 import {
   avatarSkeletonVariants,
+  chipSkeletonVariants,
   skeletonVariants,
   textSkeletonVariants,
   type AvatarSkeletonVariantProps,
+  type ChipSkeletonVariantProps,
   type SkeletonVariantProps,
   type TextSkeletonVariantProps,
 } from "./skeleton.variants";
@@ -54,6 +56,22 @@ export function AvatarSkeleton({ className, ...props }: AvatarSkeletonProps) {
   return (
     <Skeleton
       className={avatarSkeletonVariants({ ...variantProps, className })}
+      {...componentProps}
+    />
+  );
+}
+
+export type ChipSkeletonProps = SkeletonProps & ChipSkeletonVariantProps;
+
+export function ChipSkeleton({ className, ...props }: ChipSkeletonProps) {
+  const { variantProps, componentProps } = getVariantProps(
+    props,
+    chipSkeletonVariants.variantKeys
+  );
+
+  return (
+    <Skeleton
+      className={chipSkeletonVariants({ ...variantProps, className })}
       {...componentProps}
     />
   );
