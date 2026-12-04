@@ -1,0 +1,32 @@
+.changeset/chip-skeleton.md
+  s_a74050fb99f135::t_2c1abe37569b55 1-5
+src/components/primitives/skeleton/index.ts
+  s_a74050fb99f135::t_a85adf8b62823d 5,9,15,19
+src/components/primitives/skeleton/skeleton.tsx
+  s_a74050fb99f135::t_0edcea85e9b88e 6,10,63-78
+src/components/primitives/skeleton/skeleton.variants.ts
+  s_a74050fb99f135::t_1a95359a6e5355 46-61
+stories/primitives/skeleton.stories.tsx
+  s_a74050fb99f135::t_1be92a854788f6 3,7,80-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bc60c71eb7400ad01dc28d334be7553ff8002001",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_a74050fb99f135": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9f9b5908-edec-417a-847a-a52e90fb879c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
