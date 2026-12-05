@@ -25,6 +25,7 @@ export * from "./spinner";
 export * from "./status-dot";
 export * from "./surface";
 export * from "./switch";
+export * from "./table";
 export * from "./thumbnail";
 export * from "./tooltip";
 export * from "./typography";

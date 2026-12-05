@@ -1,0 +1,10 @@
+---
+"@monbon-ui/react": minor
+---
+
+- Add Table and its parts: `Table`, `TableHeader`, `TableBody`, `TableRow`, `TableHead` and `TableCell`. The table scrolls itself without a scrollbar, with a sticky header and a row-tall scroll fade below it, and shrinks in a flex column so what sits above and below keeps its height. `TableHead` becomes a sort button when given `onSort`, which `disabled` stops sorting, and `muted` dims its label, and `align="end"` lines a header up with right-aligned cells. `TableRow` highlights on hover unless `hoverable={false}`, as for skeleton rows
+- Add `TextCell`, `NumericCell` and `DateCell` for what goes in a table cell. `TextCell` truncates, `NumericCell` sets figures in the number font aligned right, and `DateCell` formats an ISO date as "2 Dec 2026" in the reader's locale
+- Add `ChipSkeleton`, which holds a chip's place while its value loads
+- `Chip`'s `onDismiss` is now optional, so a chip can show a value with no X
+- `Typography`'s `truncate` now works in any parent, not just in a flex layout
+- ScrollArea's top fade can start lower down, set by `--scroll-area-inset-top`

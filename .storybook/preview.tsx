@@ -62,6 +62,8 @@ const preview: Preview = {
             "Form",
             "Layout",
             "Overlay",
+            "Table",
+            ["Table", "Cells"],
             "Typography",
             "Container",
           ],
