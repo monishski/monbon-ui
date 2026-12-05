@@ -17,7 +17,7 @@ export type ChipProps = ComponentProps<"div"> &
   ChipVariantProps & {
     label: string;
     start?: ReactNode;
-    onDismiss: () => void;
+    onDismiss?: () => void;
   };
 
 export function Chip({
@@ -56,15 +56,17 @@ export function Chip({
       <Typography type={textType} fullWidth={false} truncate className={labelSlot()}>
         {children}
       </Typography>
-      <IconButton
-        variant="ghost"
-        size={iconButtonSize}
-        aria-label={`Remove ${label}`}
-        onClick={onDismiss}
-        className={dismiss()}
-      >
-        <X />
-      </IconButton>
+      {onDismiss && (
+        <IconButton
+          variant="ghost"
+          size={iconButtonSize}
+          aria-label={`Remove ${label}`}
+          onClick={onDismiss}
+          className={dismiss()}
+        >
+          <X />
+        </IconButton>
+      )}
     </Row>
   );
 }

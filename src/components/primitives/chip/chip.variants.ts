@@ -8,6 +8,8 @@ export const chipVariants = tv({
       "w-fit max-w-full shrink-0",
       "border border-transparent bg-clip-padding whitespace-nowrap",
       "text-default-text-contrast",
+      // NOTE: The X brings its own padding
+      "has-[>button]:pr-1",
     ],
     start: "shrink-0 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg]:stroke-[1.5]",
     label: "min-w-0",
@@ -24,11 +26,11 @@ export const chipVariants = tv({
     },
     size: {
       xs: {
-        root: "h-element-xs rounded-element-xs pr-1 pl-2",
+        root: "h-element-xs rounded-element-xs px-2",
         start: "[&_svg]:size-3",
       },
       sm: {
-        root: "h-element-sm rounded-element-sm pr-1 pl-2",
+        root: "h-element-sm rounded-element-sm px-2",
         start: "[&_svg]:size-3.5",
       },
     },
