@@ -77,7 +77,8 @@ export const typographyVariants = tv({
       keep: "break-keep",
     },
     truncate: {
-      true: "truncate",
+      // NOTE: Clipping needs a block, as inline text has no edge to cut at
+      true: "block truncate",
     },
     maxLines: {
       1: "line-clamp-1",
