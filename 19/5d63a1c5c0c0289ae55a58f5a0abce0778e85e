@@ -1,0 +1,36 @@
+src/components/primitives/sortable-check-list/sortable-check-list.variants.ts
+  s_ae366998eafdf0::t_75df0f4d4eb205 1-30
+  s_ae366998eafdf0::t_c83d70b0ecd966 31-43
+stories/primitives/sortable-check-list.stories.tsx
+  s_ae366998eafdf0::t_4b32662e87edf1 1-56
+src/components/primitives/sortable-check-list/sortable-check-list.tsx
+  s_ae366998eafdf0::t_58f6ae6259506b 1-19,21-23,25-29,31-32,34-55,58-60,74-76,88-92,95-98,100-102,105-107
+  h_8087c96937daf8 20,24,30,33,56-57,61-73,77-87,93-94,99,103-104
+src/components/primitives/sortable-check-list/index.ts
+  s_ae366998eafdf0::t_9dd61d39bb9e8f 1-9
+.changeset/table.md
+  s_ae366998eafdf0::t_0bb6a247bea948 8
+src/components/primitives/index.ts
+  s_ae366998eafdf0::t_95c1b0c7dfc4cf 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "195d63a1c5c0c0289ae55a58f5a0abce0778e85e",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_ae366998eafdf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7ad651d0-9b3d-4f99-a2bb-00a76a5178db",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
