@@ -1,0 +1,14 @@
+src/styles/typography.semantics.css
+  h_8087c96937daf8 73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "84491f45659f84c1e3236f1a9d8f1bafcc555fc9",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
