@@ -1,0 +1,14 @@
+src/components/primitives/typography/typography.variants.ts
+  h_8087c96937daf8 80-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "181f1cc7b7a3d3e868d6b72e27cd8889595f03c1",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
