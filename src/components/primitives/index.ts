@@ -22,6 +22,7 @@ export * from "./scroll-area";
 export * from "./segmented-bar";
 export * from "./select";
 export * from "./skeleton";
+export * from "./sortable-check-list";
 export * from "./spinner";
 export * from "./status-dot";
 export * from "./surface";
