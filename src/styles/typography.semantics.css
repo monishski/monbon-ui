@@ -70,7 +70,7 @@
   --text-body-lg-leading: var(--font-leading-normal);
 
   --text-label-size: var(--font-size-base);
-  --text-label-weight: var(--font-weight-medium);
+  --text-label-weight: var(--font-weight-semibold);
   --text-label-leading: var(--font-leading-normal);
 
   --text-code-size: var(--font-size-base);

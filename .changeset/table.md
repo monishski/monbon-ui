@@ -7,4 +7,5 @@
 - Add `ChipSkeleton`, which holds a chip's place while its value loads
 - `Chip`'s `onDismiss` is now optional, so a chip can show a value with no X
 - `Typography`'s `truncate` now works in any parent, not just in a flex layout
+- Labels (`typography-label`) are now semibold rather than medium, so they stand out more from body text
 - ScrollArea's top fade can start lower down, set by `--scroll-area-inset-top`
