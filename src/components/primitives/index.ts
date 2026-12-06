@@ -17,6 +17,7 @@ export * from "./input";
 export * from "./label";
 export * from "./list";
 export * from "./menu";
+export * from "./pagination";
 export * from "./popover";
 export * from "./scroll-area";
 export * from "./segmented-bar";

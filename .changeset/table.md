@@ -6,6 +6,7 @@
 - Add `TextCell`, `NumericCell` and `DateCell` for what goes in a table cell. `TextCell` truncates, `NumericCell` sets figures in the number font aligned right, and `DateCell` formats an ISO date as "2 Dec 2026" in the reader's locale
 - Add `Checkbox`, on Base UI's, at 16px. Its fill grows from the middle as the tick draws in, and `indeterminate` shows a minus for a partly ticked group. With `aria-invalid` it gets the error ring, and fills with the error colour when ticked
 - Add `SortableCheckList`, a list whose rows can be ticked, with a tick on the right as in Select, and dragged into a new order with the pointer or keyboard. Pass `items` in order with `onReorder`, `checkedIds` with `onCheckedIdsChange`, and `uncheckableIds` for rows whose tick stays as it is, with no hover, but which can still move
+- Add `Pagination`, controlled with `page` (from 1), `pageCount` and `onPageChange`. It shows the first and last pages and the current one with one either side, in at most 7 slots, so the arrows stay put as you page
 - Add `ChipSkeleton`, which holds a chip's place while its value loads
 - `Chip`'s `onDismiss` is now optional, so a chip can show a value with no X
 - `Typography`'s `truncate` now works in any parent, not just in a flex layout
