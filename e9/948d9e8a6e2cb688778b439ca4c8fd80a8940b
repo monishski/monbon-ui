@@ -1,0 +1,28 @@
+.changeset/table.md
+  s_ae366998eafdf0::t_436eaa2997fd4f 8
+src/components/primitives/sortable-check-list/sortable-check-list.tsx
+  s_ae366998eafdf0::t_dafa2b6088077b 3,61,68,70,78,82,95
+src/components/primitives/sortable-check-list/sortable-check-list.variants.ts
+  s_ae366998eafdf0::t_7ed7d7627f242d 22,26-28,33-36,38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e9948d9e8a6e2cb688778b439ca4c8fd80a8940b",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_ae366998eafdf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7ad651d0-9b3d-4f99-a2bb-00a76a5178db",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
