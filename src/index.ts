@@ -9,3 +9,4 @@ export {
 export { useDebouncedValue } from "./hooks/use-debounced-value";
 
 export * from "./components/primitives";
+export * from "./components/composites";

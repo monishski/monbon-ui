@@ -63,7 +63,7 @@ const preview: Preview = {
             "Layout",
             "Overlay",
             "Table",
-            ["Table", "Cells", "Pagination"],
+            ["Table", "Cells", "Pagination", "DataTable"],
             "Typography",
             "Container",
           ],
