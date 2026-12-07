@@ -1,0 +1,24 @@
+src/styles/utilities.css
+  s_a74050fb99f135::t_94552b7386e2a2 16,20-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "defc19e8297aa1b0ef99b22f71924ffc6a02ae59",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_a74050fb99f135": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9f9b5908-edec-417a-847a-a52e90fb879c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
