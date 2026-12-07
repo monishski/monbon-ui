@@ -1,0 +1,57 @@
+src/components/composites/data-table/data-table-pagination.variants.ts
+  h_8087c96937daf8 1-15
+src/components/composites/data-table/data-table-pagination.tsx
+  h_8087c96937daf8 24,27
+  s_ae366998eafdf0::t_fe35b60fbdb1a2 1-23,25-26,28-47
+src/components/composites/data-table/data-table.tsx
+  s_ae366998eafdf0::t_b8497accce76d9 1-3,5-14,16-18,20,22-34,36-42,46,48,63-64,67-69,73,111-112
+  h_8087c96937daf8 4,15,19,21,35,43-45,47,49-62,65-66,70-72,75-110
+  s_ae366998eafdf0::t_1cec13f3f9b176 74
+stories/composites/data-table.stories.tsx
+  s_ae366998eafdf0::t_099b7c666b237e 1-306
+  s_ae366998eafdf0::t_5ec57f1a6aba05 307-338
+src/components/composites/data-table/data-table-columns-picker.tsx
+  h_8087c96937daf8 1-113
+src/components/composites/data-table/data-table.variants.ts
+  s_ae366998eafdf0::t_fe016d18de889d 1-6,8,11-23
+  h_8087c96937daf8 7,9-10
+.changeset/table.md
+  s_ae366998eafdf0::t_3cd482860eee1e 10
+.storybook/preview.tsx
+  s_ae366998eafdf0::t_09e7d9089cb604 66
+package.json
+  s_ae366998eafdf0::t_54c8ae4ed8ad80 102
+pnpm-lock.yaml
+  s_ae366998eafdf0::t_09fa60ad98ee32 17-19,1417-1432,1439-1445,4862-4879,4886-4891
+src/components/composites/data-table/data-table-columns-picker.variants.ts
+  s_ae366998eafdf0::t_90619bdd0c6171 1-28
+src/components/composites/data-table/index.ts
+  s_ae366998eafdf0::t_ddb98c5b8c391d 1-30
+src/components/composites/data-table/use-data-table.ts
+  s_ae366998eafdf0::t_cbc7c4e84031c6 1-56
+src/components/composites/index.ts
+  s_ae366998eafdf0::t_75eb374f73419b 1
+src/index.ts
+  s_ae366998eafdf0::t_eb8cfd4150efcd 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ae9f0cdc0bb78bd8ccf18669c717e4610a79da14",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_ae366998eafdf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7ad651d0-9b3d-4f99-a2bb-00a76a5178db",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
