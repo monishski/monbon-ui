@@ -1,0 +1,67 @@
+src/components/primitives/table/table.variants.ts
+  h_8087c96937daf8 26,63
+  s_a74050fb99f135::t_427f06995c2d02 1-6,15-25,27-33,44-51,55-57,60-62,64-68,74-84,86-97
+src/components/primitives/table/table.tsx
+  h_8087c96937daf8 51,54,56,122
+  s_a74050fb99f135::t_e2fb4fced8d06e 2-5,8-16,18-19,21,31,34,37-38,43,46,49-50,53,55,58-59,65,71-79,81-82,96,118-119,121,124-128,132
+  s_a74050fb99f135::t_9615ed9ed3461c 6-7,24-25,83,93-95
+  s_ae366998eafdf0::t_2271430955fd2f 1,20,23,26,28-30,32-33,35-36,39-42,44-45,47-48,52,80,84-92,97-117,120,123,129-131
+  s_ae366998eafdf0::t_6c8c1ce907b636 133-136,138-151
+src/components/primitives/table/index.ts
+  s_a74050fb99f135::t_5e7f6feb574067 1-28
+  s_ae366998eafdf0::t_b167b2a473211b 29
+src/components/primitives/table/cells/date-cell.tsx
+  h_8087c96937daf8 1-16,18-24
+  s_ae366998eafdf0::t_dad9b7ad97c9dc 17
+stories/primitives/table.stories.tsx
+  s_a74050fb99f135::t_ce486bd3cbd22f 1-304
+stories/primitives/table-cells.stories.tsx
+  s_ae366998eafdf0::t_c1c294cc078a75 14,17,26-27,35-36,40-41
+  s_ae366998eafdf0::t_ca1a70de80e190 3-4,10,13,15-16,18-19,28-31,37,42
+  s_ae366998eafdf0::t_ae651fbc208236 1-2,5-9,11-12,20-25,32-34,38-39,43
+  s_ae366998eafdf0::t_3156876d5cc91a 44-48
+.changeset/table.md
+  s_ae366998eafdf0::t_4e2959d5757865 6-9,11
+  s_ae366998eafdf0::t_85b46ef3afcf39 10
+.storybook/preview.tsx
+  s_ae366998eafdf0::t_66bdd2ca2d0260 65-66
+src/components/primitives/index.ts
+  s_a74050fb99f135::t_e4211c06aea470 28
+src/components/primitives/table/cells/index.ts
+  s_ae366998eafdf0::t_d1d7bf281136cd 1-3
+src/components/primitives/table/cells/numeric-cell.tsx
+  s_ae366998eafdf0::t_9dc17a704ae1b5 1-11
+src/components/primitives/table/cells/text-cell.tsx
+  s_ae366998eafdf0::t_e00eaf9101456d 1-11
+src/styles/typography.semantics.css
+  h_8087c96937daf8 73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0fe392f4b166a1ce172005d32901f9d3fb4dd429",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_a74050fb99f135": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9f9b5908-edec-417a-847a-a52e90fb879c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    },
+    "s_ae366998eafdf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7ad651d0-9b3d-4f99-a2bb-00a76a5178db",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
