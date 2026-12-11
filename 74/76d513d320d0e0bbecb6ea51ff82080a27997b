@@ -1,0 +1,29 @@
+src/components/primitives/table/table.variants.ts
+  h_8087c96937daf8 60,62-65
+  s_ae366998eafdf0::t_31853d208f4efd 52-53,57,61,81-84,95-100
+.changeset/table.md
+  s_ae366998eafdf0::t_97c92efbfc77d8 5
+src/components/primitives/table/table.tsx
+  s_ae366998eafdf0::t_d2601d72cfbe3c 81-82,88,103,119-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7476d513d320d0e0bbecb6ea51ff82080a27997b",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_ae366998eafdf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7ad651d0-9b3d-4f99-a2bb-00a76a5178db",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
