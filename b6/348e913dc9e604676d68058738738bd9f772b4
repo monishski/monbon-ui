@@ -1,0 +1,25 @@
+.changeset/table.md
+  s_ae366998eafdf0::t_a6abaed998b5c5 10
+src/components/composites/data-table/data-table-columns-picker.tsx
+  s_ae366998eafdf0::t_91793b8b0b73ec 33,35-38
+src/components/composites/data-table/data-table-pagination.variants.ts
+  s_ae366998eafdf0::t_23f7fc6f9a21d3 7-11
+src/components/composites/data-table/data-table.tsx
+  s_ae366998eafdf0::t_970040986a71f1 58-59,65-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b6348e913dc9e604676d68058738738bd9f772b4",
+  "prompts": {},
+  "sessions": {
+    "s_ae366998eafdf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7ad651d0-9b3d-4f99-a2bb-00a76a5178db",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
