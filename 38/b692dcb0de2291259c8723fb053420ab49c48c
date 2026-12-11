@@ -1,0 +1,21 @@
+.changeset/table.md
+  s_ae366998eafdf0::t_843e8c963fc955 8
+src/components/primitives/sortable-check-list/sortable-check-list.variants.ts
+  s_ae366998eafdf0::t_45d3beeac86f21 35,37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "38b692dcb0de2291259c8723fb053420ab49c48c",
+  "prompts": {},
+  "sessions": {
+    "s_ae366998eafdf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7ad651d0-9b3d-4f99-a2bb-00a76a5178db",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
