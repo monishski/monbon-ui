@@ -43,3 +43,19 @@ export const avatarSkeletonVariants = tv({
 });
 
 export type AvatarSkeletonVariantProps = VariantProps<typeof avatarSkeletonVariants>;
+
+// NOTE: A chip's size and radius, with a width that follows the value it stands in for
+export const chipSkeletonVariants = tv({
+  base: "shrink-0",
+  variants: {
+    size: {
+      xs: "h-element-xs rounded-element-xs",
+      sm: "h-element-sm rounded-element-sm",
+    },
+  },
+  defaultVariants: {
+    size: "sm",
+  },
+});
+
+export type ChipSkeletonVariantProps = VariantProps<typeof chipSkeletonVariants>;

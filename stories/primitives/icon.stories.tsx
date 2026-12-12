@@ -54,7 +54,22 @@ export const Default: Story = {
 export const Sizes: Story = {
   render: () => (
     <Row gap="md" className="p-4">
-      {(["3xs", "2xs", "xs", "sm", "md", "lg"] as const).map((size) => (
+      {(
+        [
+          "3xs",
+          "2xs",
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl",
+          "2xl",
+          "3xl",
+          "4xl",
+          "5xl",
+          "6xl",
+        ] as const
+      ).map((size) => (
         <Icon key={size} size={size}>
           <Info />
         </Icon>

@@ -38,7 +38,10 @@ const meta = {
     },
     start: { control: false, description: "Before the value, e.g. an avatar" },
     ...variantArgTypes,
-    onDismiss: { control: false, description: "Called when the X is pressed" },
+    onDismiss: {
+      control: false,
+      description: "Called when the X is pressed; without it there is no X",
+    },
   },
 } satisfies Meta<typeof Chip>;
 
@@ -81,6 +84,15 @@ export const Start: Story = {
         fallback={<Store />}
       />
     ),
+  },
+};
+
+export const NoDismiss: Story = {
+  args: {
+    label: "Groceries",
+    variant: "secondary",
+    size: "xs",
+    onDismiss: undefined,
   },
 };
 

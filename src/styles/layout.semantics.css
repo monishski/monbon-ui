@@ -8,6 +8,12 @@
   --radius-element-sm: var(--radius-lg); /* 8px */
   --radius-element-md: 0.625rem; /* 10px */
   --radius-element-lg: var(--radius-xl); /* 12px */
+  --radius-element-xl: 0.875rem; /* 14px */
+  --radius-element-2xl: var(--radius-2xl); /* 16px */
+  --radius-element-3xl: 1.125rem; /* 18px */
+  --radius-element-4xl: 1.25rem; /* 20px */
+  --radius-element-5xl: 1.375rem; /* 22px */
+  --radius-element-6xl: var(--radius-3xl); /* 24px */
 
   --spacing-menu-sm: 0.125rem; /* 2px */
   --radius-menu-sm: var(--radius-lg); /* 8px */
@@ -32,4 +38,10 @@
   --spacing-element-sm: var(--size-element-sm);
   --spacing-element-md: var(--size-element-md);
   --spacing-element-lg: var(--size-element-lg);
+  --spacing-element-xl: var(--size-element-xl);
+  --spacing-element-2xl: var(--size-element-2xl);
+  --spacing-element-3xl: var(--size-element-3xl);
+  --spacing-element-4xl: var(--size-element-4xl);
+  --spacing-element-5xl: var(--size-element-5xl);
+  --spacing-element-6xl: var(--size-element-6xl);
 }

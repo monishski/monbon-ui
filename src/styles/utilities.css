@@ -13,11 +13,18 @@
 }
 
 @utility scroll-area-overflow-mask {
+  /* --scroll-area-inset-top keeps a sticky header out of the top fade */
   mask-image:
     linear-gradient(
       to bottom,
-      transparent 0,
-      black min(var(--scroll-area-shadow-size, 40px), var(--scroll-area-overflow-y-start)),
+      black 0,
+      black var(--scroll-area-inset-top, 0px),
+      transparent var(--scroll-area-inset-top, 0px),
+      black
+        calc(
+          var(--scroll-area-inset-top, 0px) +
+            min(var(--scroll-area-shadow-size, 40px), var(--scroll-area-overflow-y-start))
+        ),
       black
         calc(
           100% -

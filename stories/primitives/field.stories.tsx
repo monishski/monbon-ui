@@ -3,6 +3,7 @@ import type { CalendarDate } from "@internationalized/date";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Globe, Mail } from "lucide-react";
 
+import { Checkbox } from "../../src/components/primitives/checkbox";
 import { DateInput } from "../../src/components/primitives/date-input";
 import {
   Field,
@@ -38,6 +39,7 @@ function ExampleFields({
   const [country, setCountry] = useState<string | null>(null);
   const [date, setDate] = useState<CalendarDate | null>(null);
   const [acceptedTerms, setAcceptedTerms] = useState(false);
+  const [hasUpdates, setHasUpdates] = useState(false);
 
   return (
     <Stack className="w-72" gap="md" align="stretch">
@@ -114,6 +116,28 @@ function ExampleFields({
             <FieldDescription>You must accept the terms to continue</FieldDescription>
           )}
           {errorMessage && <FieldError>{errorMessage}</FieldError>}
+        </Stack>
+      </Field>
+      <Field invalid={invalid} disabled={disabled}>
+        <Stack align="start" gap="xs">
+          <Row justify="start" align="start" gap="sm">
+            <Checkbox
+              id={`${idPrefix}-updates`}
+              checked={hasUpdates}
+              onCheckedChange={setHasUpdates}
+              disabled={disabled}
+              aria-invalid={invalid || undefined}
+            />
+            <FieldLabel htmlFor={`${idPrefix}-updates`}>
+              Send me product updates
+            </FieldLabel>
+          </Row>
+          {withDescription && (
+            <FieldDescription className="ml-6">
+              Once a month, and you can stop at any time
+            </FieldDescription>
+          )}
+          {errorMessage && <FieldError className="ml-6">{errorMessage}</FieldError>}
         </Stack>
       </Field>
     </Stack>
