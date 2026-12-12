@@ -1,0 +1,39 @@
+src/components/primitives/empty-state/empty-state.variants.ts
+  h_8087c96937daf8 8,12-13,16,21
+  s_ae366998eafdf0::t_c16d1bd99ac9b6 1-7,9-11,14-15,17-20,22-26
+src/components/primitives/empty-state/empty-state.tsx
+  s_ae366998eafdf0::t_ebaff07ce5b0f2 1-9,24-34,36-39,44-48,50-51,57-63
+  h_8087c96937daf8 11-13,16,19,22,35,42,49,53
+  s_ae366998eafdf0::t_12dbd6a9509ae1 10,14-15,17-18,20-21,23,40-41,43,52,54-56
+src/components/primitives/empty-state/index.ts
+  s_ae366998eafdf0::t_b028720ddd1ea2 1-2
+stories/primitives/empty-state.stories.tsx
+  s_ae366998eafdf0::t_187778199a8755 1-99
+.changeset/table.md
+  s_ae366998eafdf0::t_b172ee00681501 11
+src/components/primitives/index.ts
+  s_ae366998eafdf0::t_1de4d571005501 13
+stories/composites/data-table.stories.tsx
+  s_ae366998eafdf0::t_60662b44736f53 2,14,150,152-157,160-161,186,188-193,196-197,221,223-228,231-232,257,259-264,267-268
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4a1532f2e1977ea315c4d55237d928f5f77cf18a",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_ae366998eafdf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7ad651d0-9b3d-4f99-a2bb-00a76a5178db",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
