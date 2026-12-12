@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { Boxes, Store, TriangleAlert } from "lucide-react";
+import { Store } from "lucide-react";
 
 import {
   createDataTableColumnHelper,
@@ -11,6 +11,7 @@ import {
 import { Avatar } from "../../src/components/primitives/avatar";
 import { Button } from "../../src/components/primitives/button";
 import { Chip } from "../../src/components/primitives/chip";
+import { EmptyState } from "../../src/components/primitives/empty-state";
 import { Row, Stack } from "../../src/components/primitives/flex";
 import { Surface } from "../../src/components/primitives/surface";
 import { DateCell, NumericCell, TextCell } from "../../src/components/primitives/table";
@@ -146,34 +147,18 @@ export const Default: Story = {
         </Row>
         <DataTable
           table={table}
-          empty={
-            <Surface variant="placeholder" radius="container-inner" className="h-full">
-              <Stack gap="sm" fullHeight>
-                <Boxes
-                  className="text-default-text-placeholder size-10"
-                  strokeWidth={1}
-                />
-                <Typography color="muted" align="center">
-                  No transactions in this view
-                </Typography>
-              </Stack>
-            </Surface>
-          }
+          empty={<EmptyState size="lg" message="No transactions in this view" />}
           error={
-            <Surface variant="error" radius="container-inner" className="h-full">
-              <Stack gap="sm" fullHeight>
-                <TriangleAlert
-                  className="text-error-text-placeholder size-10"
-                  strokeWidth={1}
-                />
-                <Typography color="error" align="center">
-                  Couldn’t load transactions
-                </Typography>
-                <Button variant="outline" size="sm">
+            <EmptyState
+              variant="error"
+              size="lg"
+              message="Couldn’t load transactions"
+              action={
+                <Button variant="outline" size="md">
                   Try again
                 </Button>
-              </Stack>
-            </Surface>
+              }
+            />
           }
         />
         <DataTablePagination table={table} />
@@ -198,34 +183,18 @@ export const Loading: Story = {
         <DataTable
           table={table}
           isLoading
-          empty={
-            <Surface variant="placeholder" radius="container-inner" className="h-full">
-              <Stack gap="sm" fullHeight>
-                <Boxes
-                  className="text-default-text-placeholder size-10"
-                  strokeWidth={1}
-                />
-                <Typography color="muted" align="center">
-                  No transactions in this view
-                </Typography>
-              </Stack>
-            </Surface>
-          }
+          empty={<EmptyState size="lg" message="No transactions in this view" />}
           error={
-            <Surface variant="error" radius="container-inner" className="h-full">
-              <Stack gap="sm" fullHeight>
-                <TriangleAlert
-                  className="text-error-text-placeholder size-10"
-                  strokeWidth={1}
-                />
-                <Typography color="error" align="center">
-                  Couldn’t load transactions
-                </Typography>
-                <Button variant="outline" size="sm">
+            <EmptyState
+              variant="error"
+              size="lg"
+              message="Couldn’t load transactions"
+              action={
+                <Button variant="outline" size="md">
                   Try again
                 </Button>
-              </Stack>
-            </Surface>
+              }
+            />
           }
         />
         <DataTablePagination table={table} />
@@ -249,34 +218,18 @@ export const Empty: Story = {
         </Row>
         <DataTable
           table={table}
-          empty={
-            <Surface variant="placeholder" radius="container-inner" className="h-full">
-              <Stack gap="sm" fullHeight>
-                <Boxes
-                  className="text-default-text-placeholder size-10"
-                  strokeWidth={1}
-                />
-                <Typography color="muted" align="center">
-                  No transactions in this view
-                </Typography>
-              </Stack>
-            </Surface>
-          }
+          empty={<EmptyState size="lg" message="No transactions in this view" />}
           error={
-            <Surface variant="error" radius="container-inner" className="h-full">
-              <Stack gap="sm" fullHeight>
-                <TriangleAlert
-                  className="text-error-text-placeholder size-10"
-                  strokeWidth={1}
-                />
-                <Typography color="error" align="center">
-                  Couldn’t load transactions
-                </Typography>
-                <Button variant="outline" size="sm">
+            <EmptyState
+              variant="error"
+              size="lg"
+              message="Couldn’t load transactions"
+              action={
+                <Button variant="outline" size="md">
                   Try again
                 </Button>
-              </Stack>
-            </Surface>
+              }
+            />
           }
         />
         <DataTablePagination table={table} />
@@ -301,34 +254,18 @@ export const Error: Story = {
         <DataTable
           table={table}
           isError
-          empty={
-            <Surface variant="placeholder" radius="container-inner" className="h-full">
-              <Stack gap="sm" fullHeight>
-                <Boxes
-                  className="text-default-text-placeholder size-10"
-                  strokeWidth={1}
-                />
-                <Typography color="muted" align="center">
-                  No transactions in this view
-                </Typography>
-              </Stack>
-            </Surface>
-          }
+          empty={<EmptyState size="lg" message="No transactions in this view" />}
           error={
-            <Surface variant="error" radius="container-inner" className="h-full">
-              <Stack gap="sm" fullHeight>
-                <TriangleAlert
-                  className="text-error-text-placeholder size-10"
-                  strokeWidth={1}
-                />
-                <Typography color="error" align="center">
-                  Couldn’t load transactions
-                </Typography>
-                <Button variant="outline" size="sm">
+            <EmptyState
+              variant="error"
+              size="lg"
+              message="Couldn’t load transactions"
+              action={
+                <Button variant="outline" size="md">
                   Try again
                 </Button>
-              </Stack>
-            </Surface>
+              }
+            />
           }
         />
         <DataTablePagination table={table} />
