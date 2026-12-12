@@ -18,6 +18,12 @@ export const iconVariants = tv({
       sm: "size-element-sm rounded-element-sm [&_svg]:size-4",
       md: "size-element-md rounded-element-md [&_svg]:size-4.5",
       lg: "size-element-lg rounded-element-lg [&_svg]:size-5",
+      xl: "size-element-xl rounded-element-xl [&_svg]:size-5.5",
+      "2xl": "size-element-2xl rounded-element-2xl [&_svg]:size-6",
+      "3xl": "size-element-3xl rounded-element-3xl [&_svg]:size-6.5",
+      "4xl": "size-element-4xl rounded-element-4xl [&_svg]:size-7",
+      "5xl": "size-element-5xl rounded-element-5xl [&_svg]:size-7.5",
+      "6xl": "size-element-6xl rounded-element-6xl [&_svg]:size-8",
     },
     color: {
       inherit: "",
