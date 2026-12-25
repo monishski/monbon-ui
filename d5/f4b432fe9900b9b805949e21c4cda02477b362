@@ -1,0 +1,31 @@
+.changeset/dialog-and-stepper.md
+  s_320954ee3c3508::t_708bf0665d914c 9
+src/components/primitives/spinner/spinner.variants.ts
+  s_817250054efd46::t_fe3cde225d350e 6,14-19,24
+stories/primitives/spinner.stories.tsx
+  s_817250054efd46::t_93d0860606057f 16-17,52-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d5f4b432fe9900b9b805949e21c4cda02477b362",
+  "prompts": {},
+  "sessions": {
+    "s_320954ee3c3508": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bcdd8939-8f3a-4a81-9ccb-8140b8799dfe",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    },
+    "s_817250054efd46": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c927ffa8-dc29-451c-832b-7d2a8a81f78b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
