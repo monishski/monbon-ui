@@ -1,0 +1,24 @@
+src/components/primitives/scroll-area/scroll-area.tsx
+  s_320954ee3c3508::t_51de088a73837e 15,25,51-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a4d5564079fc0262993ba7eace6dca17ac3b2cf7",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_320954ee3c3508": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bcdd8939-8f3a-4a81-9ccb-8140b8799dfe",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
