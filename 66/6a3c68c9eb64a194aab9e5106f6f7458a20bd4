@@ -1,0 +1,19 @@
+README.md
+  s_0d4d15fbec2ce1::t_936b5a63e494cf 45,47-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "666a3c68c9eb64a194aab9e5106f6f7458a20bd4",
+  "prompts": {},
+  "sessions": {
+    "s_0d4d15fbec2ce1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0adf20b5-b639-46f7-9507-16cba0c1cf1e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
