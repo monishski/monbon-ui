@@ -5,7 +5,7 @@ import { tv } from "../../../utils/tv";
 export const tooltipVariants = tv({
   slots: {
     tooltipContent: [
-      "relative z-50 w-fit max-w-xs px-3 py-1.5 text-balance",
+      "relative z-50 w-fit max-w-xs px-3 py-1.5 text-pretty",
       "bg-panel text-default-text-contrast typography-supporting border-default-line border",
       "rounded-element-sm origin-[var(--transform-origin)] shadow-md outline-hidden",
       "data-open:animate-in data-closed:animate-out",

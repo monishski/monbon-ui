@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { Info } from "lucide-react";
+import { Info, PartyPopper } from "lucide-react";
 
 import { Row } from "../../src/components/primitives/flex";
 import { Icon, iconVariants } from "../../src/components/primitives/icon";
@@ -68,6 +68,7 @@ export const Sizes: Story = {
           "4xl",
           "5xl",
           "6xl",
+          "display",
         ] as const
       ).map((size) => (
         <Icon key={size} size={size}>
@@ -112,5 +113,14 @@ export const Tooltip_: Story = {
         </TooltipContent>
       </Tooltip>
     </Row>
+  ),
+};
+
+// A button with the icon's look, such as a screen's main icon that sets something off
+export const Button: Story = {
+  render: () => (
+    <Icon as="button" size="display" color="inherit" label="More confetti">
+      <PartyPopper className="text-success-solid" />
+    </Icon>
   ),
 };

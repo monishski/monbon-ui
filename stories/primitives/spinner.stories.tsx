@@ -13,6 +13,8 @@ const variantArgTypes = getVariantArgTypes<SpinnerVariantProps>({
   defaultVariants: spinnerVariants.defaultVariants,
   descriptions: {
     size: "Spinner size",
+    color:
+      "default for most places, muted next to secondary text, accent for something the user is waiting on",
   },
 });
 
@@ -47,6 +49,17 @@ export const Sizes: Story = {
       <Spinner size="md" />
       <Spinner size="lg" />
       <Spinner size="xl" />
+      <Spinner size="2xl" />
+    </Row>
+  ),
+};
+
+export const Colors: Story = {
+  render: () => (
+    <Row gap="lg" className="p-4">
+      <Spinner color="default" size="xl" />
+      <Spinner color="muted" size="xl" />
+      <Spinner color="accent" size="xl" />
     </Row>
   ),
 };

@@ -12,6 +12,7 @@ export type ScrollAreaProps = ComponentProps<typeof BaseScrollArea.Root> & {
   size?: number;
   showScrollbar?: boolean;
   viewportRef?: Ref<HTMLDivElement>;
+  contentClassName?: ComponentProps<typeof BaseScrollArea.Content>["className"];
 };
 
 export function ScrollArea({
@@ -21,6 +22,7 @@ export function ScrollArea({
   style,
   showScrollbar = true,
   viewportRef,
+  contentClassName,
   ...props
 }: ScrollAreaProps) {
   const shadowSizeStyle: Record<"--scroll-area-shadow-size", string> = {
@@ -46,7 +48,10 @@ export function ScrollArea({
         data-slot="scroll-area-viewport"
         className={viewport()}
       >
-        <BaseScrollArea.Content data-slot="scroll-area-content">
+        <BaseScrollArea.Content
+          data-slot="scroll-area-content"
+          className={contentClassName}
+        >
           {children}
         </BaseScrollArea.Content>
       </BaseScrollArea.Viewport>
