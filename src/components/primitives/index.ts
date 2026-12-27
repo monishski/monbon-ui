@@ -9,6 +9,7 @@ export * from "./date-input";
 export * from "./date-picker";
 export * from "./date-range-input";
 export * from "./date-range-picker";
+export * from "./dialog";
 export * from "./divider";
 export * from "./empty-state";
 export * from "./field";
