@@ -1,0 +1,24 @@
+src/components/primitives/tooltip/tooltip.variants.ts
+  s_817250054efd46::t_6bf37c67f484b3 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ac37bb6b3a64c8db7e1fe32b0184437f8d3556a3",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_817250054efd46": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c927ffa8-dc29-451c-832b-7d2a8a81f78b",
+        "model": "unknown"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
