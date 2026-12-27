@@ -15,9 +15,6 @@ export const buttonVariants = tv({
     fullWidth: {
       true: "w-full",
     },
-    variant: {
-      link: "text-default-text-contrast underline-offset-4 hover:underline",
-    },
   },
   defaultVariants: {
     size: "md",
