@@ -1,0 +1,37 @@
+package.json
+  s_817250054efd46::t_5f0b91e1dc58db 76,105
+pnpm-lock.yaml
+  s_817250054efd46::t_edb7864ec16ce6 23-25,87-89,1487-1489,1829-1831,3510,4959-4960,5374-5375
+src/components/primitives/confetti/confetti.tsx
+  s_817250054efd46::t_4acb03f4aae173 1-119
+src/components/primitives/confetti/index.ts
+  s_817250054efd46::t_97e9189bc4121f 1
+src/components/primitives/index.ts
+  s_ae366998eafdf0::t_01ca11e4e0351d 8
+stories/primitives/confetti.stories.tsx
+  s_817250054efd46::t_927409309b4393 1-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7f62fb556e8eae24d6c06347eff5998a5808ba45",
+  "prompts": {},
+  "sessions": {
+    "s_817250054efd46": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c927ffa8-dc29-451c-832b-7d2a8a81f78b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    },
+    "s_ae366998eafdf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7ad651d0-9b3d-4f99-a2bb-00a76a5178db",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
