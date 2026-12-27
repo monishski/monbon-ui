@@ -5,6 +5,7 @@ export * from "./calendar";
 export * from "./checkbox";
 export * from "./chip";
 export * from "./combobox";
+export * from "./confetti";
 export * from "./date-input";
 export * from "./date-picker";
 export * from "./date-range-input";
