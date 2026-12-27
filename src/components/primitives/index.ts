@@ -28,6 +28,7 @@ export * from "./skeleton";
 export * from "./sortable-check-list";
 export * from "./spinner";
 export * from "./status-dot";
+export * from "./stepper";
 export * from "./surface";
 export * from "./switch";
 export * from "./table";
