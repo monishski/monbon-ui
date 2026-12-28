@@ -9,6 +9,8 @@ export const baseButtonVariants = tv({
     "aria-invalid:border-error-border aria-invalid:ring-error-bg aria-invalid:ring-focus",
     "active:scale-[0.95] active:not-aria-[haspopup]:translate-y-0.5",
     "[&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg]:stroke-[1.5]",
+    // A spinner takes the button's text colour, as its icons do
+    "[&_[data-slot=spinner]]:text-current",
     "tracking-tight text-balance",
   ],
   variants: {
@@ -25,6 +27,11 @@ export const baseButtonVariants = tv({
         "bg-negative-bg hover:bg-negative-bg-hover data-popup-open:bg-negative-bg-hover !text-negative-text",
         "focus-visible:border-negative-border focus-visible:ring-negative-bg",
         "font-semibold",
+      ],
+      // An outline in error colours, for the action of a failed state, such as "Try again"
+      error: [
+        "border-error-line hover:bg-error-bg-hover data-popup-open:bg-error-bg-hover text-error-text border",
+        "focus-visible:border-error-border focus-visible:ring-error-bg",
       ],
     },
     disabled: {
@@ -47,6 +54,7 @@ export const baseButtonVariants = tv({
       variant: "destructive",
       class: "bg-negative-bg-hover",
     },
+    { active: true, variant: "error", class: "bg-error-bg-hover" },
   ],
   defaultVariants: {
     variant: "primary",

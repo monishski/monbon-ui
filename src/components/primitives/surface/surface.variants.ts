@@ -7,8 +7,10 @@ export const surfaceVariants = tv({
     variant: {
       panel: "bg-panel border-default-line border shadow-md",
       inset: "bg-default-bg",
-      placeholder: "bg-default-bg border-default-border border border-dashed",
       error: "bg-error-bg-subtle border-error-border border border-dashed",
+      outline: "bg-panel border-default-border border border-dashed",
+      // No fill or border, for content that sits straight on its parent
+      plain: "",
     },
     radius: {
       container: "rounded-container",

@@ -22,6 +22,8 @@ export type DataTableProps<TData extends RowData> = {
   error: ReactNode;
   isLoading?: boolean;
   isError?: boolean;
+  // A min-w-* class: narrower than it, the table scrolls sideways instead of squeezing its columns
+  minWidth?: string;
 };
 
 // NOTE: Fills its parent and scrolls itself, like Table
@@ -31,6 +33,7 @@ export function DataTable<TData extends RowData>({
   error,
   isLoading = false,
   isError = false,
+  minWidth,
 }: DataTableProps<TData>) {
   const { root, skeleton, placeholder } = dataTableVariants();
 
@@ -41,7 +44,7 @@ export function DataTable<TData extends RowData>({
 
   return (
     <Stack align="stretch" gap="none" className={root()}>
-      <Table>
+      <Table className={minWidth}>
         <colgroup>
           {columns.map(({ id, columnDef }) => (
             <col key={id} className={columnDef.meta?.width} />

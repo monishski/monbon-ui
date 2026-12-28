@@ -64,6 +64,7 @@ export const Variants: Story = {
       <Button variant="outline">Outline</Button>
       <Button variant="ghost">Ghost</Button>
       <Button variant="destructive">Destructive</Button>
+      <Button variant="error">Error</Button>
     </Row>
   ),
 };
@@ -86,6 +87,9 @@ export const Disabled: Story = {
       <Button disabled variant="destructive">
         Destructive
       </Button>
+      <Button disabled variant="error">
+        Error
+      </Button>
     </Row>
   ),
 };
@@ -107,6 +111,9 @@ export const Active: Story = {
       </Button>
       <Button active variant="destructive">
         Destructive
+      </Button>
+      <Button active variant="error">
+        Error
       </Button>
     </Row>
   ),

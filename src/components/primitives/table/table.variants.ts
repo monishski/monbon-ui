@@ -90,10 +90,10 @@ export const tableHeadVariants = tv({
 
 export type TableHeadVariantProps = VariantProps<typeof tableHeadVariants>;
 
-// NOTE: Tall enough for an avatar and two lines of text
+// NOTE: Tall enough for an avatar, or a line with a smaller one below it
 export const tableCellVariants = tv({
   base: [
-    "h-14 px-3 align-middle",
+    "h-12 px-3 align-middle",
     // NOTE: The outer columns sit further in, so their text isn't tight to the table's edges
     "first:pl-4 last:pr-4",
     "border-default-line border-b",
