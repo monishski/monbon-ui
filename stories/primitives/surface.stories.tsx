@@ -66,10 +66,10 @@ export const Inset: Story = {
   ),
 };
 
-export const Placeholder: Story = {
+export const Outline: Story = {
   render: () => (
     <Surface className="w-72">
-      <Surface variant="placeholder" radius="container-inner" className="h-40">
+      <Surface variant="outline" radius="container-inner" className="h-40">
         <Stack gap="sm" fullHeight>
           <Boxes className="text-default-text-placeholder size-10" strokeWidth={1} />
           <Typography color="muted" align="center">
