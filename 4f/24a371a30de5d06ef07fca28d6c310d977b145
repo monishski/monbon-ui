@@ -1,0 +1,25 @@
+.changeset/button-error-variant.md
+  s_96cb3d129316b9::t_ead169c8d31a5d 1-5
+.changeset/button-spinner-colour.md
+  s_96cb3d129316b9::t_fac65f3ffb74bd 1-5
+.changeset/merge-custom-tokens.md
+  s_96cb3d129316b9::t_1b1f3199e1edd2 1-5
+.changeset/page-empty-state.md
+  s_96cb3d129316b9::t_11efe9a5b511fa 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4f24a371a30de5d06ef07fca28d6c310d977b145",
+  "prompts": {},
+  "sessions": {
+    "s_96cb3d129316b9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5ad17445-ac4c-4975-9892-763f7a69bfd3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
