@@ -28,6 +28,11 @@ export const baseButtonVariants = tv({
         "focus-visible:border-negative-border focus-visible:ring-negative-bg",
         "font-semibold",
       ],
+      // An outline in error colours, for the action of a failed state, such as "Try again"
+      error: [
+        "border-error-line hover:bg-error-bg-hover data-popup-open:bg-error-bg-hover text-error-text border",
+        "focus-visible:border-error-border focus-visible:ring-error-bg",
+      ],
     },
     disabled: {
       true: "disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50",
@@ -49,6 +54,7 @@ export const baseButtonVariants = tv({
       variant: "destructive",
       class: "bg-negative-bg-hover",
     },
+    { active: true, variant: "error", class: "bg-error-bg-hover" },
   ],
   defaultVariants: {
     variant: "primary",
