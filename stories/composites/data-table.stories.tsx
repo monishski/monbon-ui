@@ -12,7 +12,7 @@ import { Avatar } from "../../src/components/primitives/avatar";
 import { Button } from "../../src/components/primitives/button";
 import { Chip } from "../../src/components/primitives/chip";
 import { EmptyState } from "../../src/components/primitives/empty-state";
-import { Row, Stack } from "../../src/components/primitives/flex";
+import { Row } from "../../src/components/primitives/flex";
 import { Surface } from "../../src/components/primitives/surface";
 import { DateCell, NumericCell, TextCell } from "../../src/components/primitives/table";
 import { Typography } from "../../src/components/primitives/typography";
@@ -85,14 +85,15 @@ const columns = columnHelper.columns([
     cell: ({ row }) => (
       <Row justify="start" wrap="nowrap" gap="sm">
         <Avatar size="md" src={row.original.logo} alt="" fallback={<Store />} />
-        <Stack gap="none" align="start" className="min-w-0">
-          <Typography truncate>{row.original.merchant}</Typography>
-          <Typography type="supporting" color="muted" truncate>
-            {row.original.description}
-          </Typography>
-        </Stack>
+        <Typography truncate>{row.original.merchant}</Typography>
       </Row>
     ),
+  }),
+  columnHelper.accessor("description", {
+    header: "Description",
+    enableSorting: false,
+    meta: { label: "Description" },
+    cell: ({ getValue }) => <TextCell color="muted">{getValue()}</TextCell>,
   }),
   columnHelper.accessor("category", {
     header: "Category",
@@ -137,6 +138,7 @@ export const Default: Story = {
       initialState: {
         sorting: [{ id: "created", desc: true }],
         pagination: { pageIndex: 0, pageSize: 20 },
+        columnVisibility: { notes: false },
       },
     });
 
@@ -147,6 +149,7 @@ export const Default: Story = {
         </Row>
         <DataTable
           table={table}
+          minWidth="min-w-3xl"
           empty={<EmptyState size="lg" message="No transactions in this view" />}
           error={
             <EmptyState
@@ -154,7 +157,7 @@ export const Default: Story = {
               size="lg"
               message="Couldn’t load transactions"
               action={
-                <Button variant="outline" size="md">
+                <Button variant="error" size="md">
                   Try again
                 </Button>
               }
@@ -165,6 +168,13 @@ export const Default: Story = {
       </Surface>
     );
   },
+};
+
+// NOTE: Narrower than its minWidth, so it scrolls sideways
+export const Narrow: Story = {
+  render: (args, context) => (
+    <div className="w-lg">{Default.render?.(args, context)}</div>
+  ),
 };
 
 export const Loading: Story = {
@@ -190,7 +200,7 @@ export const Loading: Story = {
               size="lg"
               message="Couldn’t load transactions"
               action={
-                <Button variant="outline" size="md">
+                <Button variant="error" size="md">
                   Try again
                 </Button>
               }
@@ -225,7 +235,7 @@ export const Empty: Story = {
               size="lg"
               message="Couldn’t load transactions"
               action={
-                <Button variant="outline" size="md">
+                <Button variant="error" size="md">
                   Try again
                 </Button>
               }
@@ -261,7 +271,7 @@ export const Error: Story = {
               size="lg"
               message="Couldn’t load transactions"
               action={
-                <Button variant="outline" size="md">
+                <Button variant="error" size="md">
                   Try again
                 </Button>
               }
