@@ -9,6 +9,8 @@ export const baseButtonVariants = tv({
     "aria-invalid:border-error-border aria-invalid:ring-error-bg aria-invalid:ring-focus",
     "active:scale-[0.95] active:not-aria-[haspopup]:translate-y-0.5",
     "[&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg]:stroke-[1.5]",
+    // A spinner takes the button's text colour, as its icons do
+    "[&_[data-slot=spinner]]:text-current",
     "tracking-tight text-balance",
   ],
   variants: {
