@@ -1,0 +1,24 @@
+src/components/primitives/button/base-button.variants.ts
+  s_96cb3d129316b9::t_07cb7568bf146b 12-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3aab618c5f5c33b484e2539a96e51f0e0102c84f",
+  "prompts": {},
+  "humans": {
+    "h_8087c96937daf8": {
+      "author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_96cb3d129316b9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5ad17445-ac4c-4975-9892-763f7a69bfd3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
