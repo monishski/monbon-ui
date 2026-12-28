@@ -24,7 +24,7 @@ export function Table({ className, ...props }: TableProps) {
   const { container, table } = tableVariants();
 
   return (
-    <ScrollArea showScrollbar={false} size={56} className={container()}>
+    <ScrollArea showScrollbar={false} size={48} className={container()}>
       <table data-slot="table" className={table({ className })} {...props} />
     </ScrollArea>
   );
