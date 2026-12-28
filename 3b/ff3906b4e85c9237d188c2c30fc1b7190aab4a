@@ -1,0 +1,23 @@
+.changeset/data-table-min-width.md
+  s_96cb3d129316b9::t_1680518b2e813d 1-5
+src/components/composites/data-table/data-table.tsx
+  s_96cb3d129316b9::t_7eab2cb9a6ecbe 25-26,36,47
+stories/composites/data-table.stories.tsx
+  s_96cb3d129316b9::t_c6101cf323e402 15,88,92-97,141,152,160,173-179,203,238,274
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3bff3906b4e85c9237d188c2c30fc1b7190aab4a",
+  "prompts": {},
+  "sessions": {
+    "s_96cb3d129316b9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5ad17445-ac4c-4975-9892-763f7a69bfd3",
+        "model": "unknown"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
