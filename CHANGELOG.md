@@ -1,5 +1,21 @@
 # @monbon-ui/react
 
+## 0.6.0
+
+### Minor Changes
+
+- [#15](https://github.com/monishski/monbon-ui/pull/15) [`4f24a37`](https://github.com/monishski/monbon-ui/commit/4f24a371a30de5d06ef07fca28d6c310d977b145) Thanks [@monishski](https://github.com/monishski)! - Button and IconButton get an `error` variant, an outline in error colours for the action of a failed state such as "Try again"
+
+- [#15](https://github.com/monishski/monbon-ui/pull/15) [`3bff390`](https://github.com/monishski/monbon-ui/commit/3bff3906b4e85c9237d188c2c30fc1b7190aab4a) Thanks [@monishski](https://github.com/monishski)! - DataTable takes a `minWidth` class: in a narrower space the table scrolls sideways instead of squeezing its columns until they overlap. Table rows are shorter (`h-12`), fitting an avatar or a line with a smaller one below it
+
+- [#15](https://github.com/monishski/monbon-ui/pull/15) [`4f24a37`](https://github.com/monishski/monbon-ui/commit/4f24a371a30de5d06ef07fca28d6c310d977b145) Thanks [@monishski](https://github.com/monishski)! - EmptyState's variants are now `outline` (the default: a panel with a dashed border), `plain` (no fill or border) and `error`; the grey `placeholder` variant is gone, from Surface too, and Surface gets `plain` and `outline`. EmptyState also takes a `description` and an `xl` size for a whole page, rounded like a page's panel. Its icon no longer sits on a tinted background: it's larger, with a line of the same width on screen however large it is (1.5px, 2px at xl). The error variant's icon is now ServerCrash, and its description is in error colours
+
+### Patch Changes
+
+- [#15](https://github.com/monishski/monbon-ui/pull/15) [`4f24a37`](https://github.com/monishski/monbon-ui/commit/4f24a371a30de5d06ef07fca28d6c310d977b145) Thanks [@monishski](https://github.com/monishski)! - A Spinner inside a Button takes the button's text colour, so it's red in a destructive button
+
+- [#15](https://github.com/monishski/monbon-ui/pull/15) [`4f24a37`](https://github.com/monishski/monbon-ui/commit/4f24a371a30de5d06ef07fca28d6c310d977b145) Thanks [@monishski](https://github.com/monishski)! - `cn` and the components' className merging know the library's radius (`rounded-container`, `rounded-element-*`, …) and `typography-*` classes, so a className that sets one replaces the component's own instead of both applying
+
 ## 0.5.0
 
 ### Minor Changes
